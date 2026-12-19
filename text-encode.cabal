@@ -62,7 +62,7 @@ common deps-lib
 
 common deps-aeson
   build-depends:
-    , aeson       >=2.0  && <2.3
+    , aeson       >=2.0  && <2.4
     , bytestring  >=0.11 && <0.13
     , text        >=1.2  && <2.2
     , text-convert >=0.1 && <0.2
@@ -77,14 +77,14 @@ common deps-cassava
 common deps-http-api-data
   build-depends:
     , bytestring     >=0.11 && <0.13
-    , http-api-data  >=0.4  && <0.7
+    , http-api-data  >=0.4  && <0.8
     , http-types     >=0.12 && <0.13
     , text           >=1.2  && <2.2
     , text-convert >=0.1 && <0.2
 
 common deps-persistent
   build-depends:
-    , persistent  >=2.13 && <2.18
+    , persistent  >=2.13 && <2.19
     , text        >=1.2  && <2.2
     , text-convert >=0.1 && <0.2
 
